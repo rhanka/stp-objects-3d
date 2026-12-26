@@ -10,4 +10,4 @@ Status: empty. First delivery planned on 29 December 2026.
 - Original shapes and names only: no existing character, brand or franchise.
 - Every file states its licence and origin. What cannot be traced stays out.
 
-Licence: MIT. Third-party material, when added, keeps its own licence and notice.
+Licence under the [Apache License 2.0](LICENSE). Third-party material, when added, keeps its own licence and notice. See [asset licences](ASSETS-LICENSES.md) for exclusions.
